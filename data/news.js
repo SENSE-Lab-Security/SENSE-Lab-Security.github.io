@@ -1,6 +1,18 @@
 // data/news.js
 const newsData = [
     {
+        date: 'DAC 2027',
+        title: 'Dr. Long has been invited to serve on the DAC 2027 program committee.',
+        content: 'The Design Automation Conference (CCF-A) is a leading venue for research on tools and methods for designing and verifying chips and electronic systems.',
+        url: 'https://dac.com/2027'
+    },
+    {
+        date: 'HSCC+ICCPS 2027',
+        title: 'Dr. Long has been invited to serve on the HSCC+ICCPS 2027 program committee.',
+        content: 'The ACM/IEEE International Conference on Cyber-Physical and Autonomous Systems is a leading forum for research on hybrid systems, real-world cyber-physical applications, and AI-enabled autonomy.',
+        url: 'https://hscc-iccps2027.taylortjohnson.com/'
+    },
+    {
         date: 'USENIX 2027',
         title: 'Dr. Long is invited to serve on the USENIX Security 2027 program committee.',
         content: 'USENIX Security is a top-tier systems security venue publishing highly selective research across security, privacy, and applied systems.',

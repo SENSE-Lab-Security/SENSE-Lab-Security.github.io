@@ -1,5 +1,56 @@
 const publicationsData = [
     {
+        year: 2027,
+        type: 'Conference',
+        area: ['software-ai-security', 'physical-sensing-security'],
+        title: 'Tick Tells: Characterizing and Exploiting Timing Side Channels in Zero-Permission Mobile Sensor Stacks',
+        authors: 'Ziyu Shao, Pai Zheng, Shixuan He, Shinan Liu, Yan Long',
+        venue: 'NDSS 2027 (To Appear)',
+        ccf: 'CCF-A',
+        links: {}
+    },
+    {
+        year: 2027,
+        type: 'Conference',
+        area: ['software-ai-security'],
+        title: 'ShareGate: Learning to Match Functional Subgraph With Shared Logic',
+        authors: 'Lingzhi Zhou, Ziyang Zheng, Shuhao Zhang, Quanjun Li, Yixi Zhang, Yan Long, Zhengyuan Shi',
+        venue: 'ICLR 2027 (To Appear)',
+        ccf: 'CCF-A',
+        acceptanceRate: 'Acceptance rate ≈24%',
+        links: {}
+    },
+    {
+        year: 2026,
+        type: 'Preprint',
+        area: ['software-ai-security'],
+        title: 'SABER: Semantics-Anchored Prompt Obfuscation Optimizer Toward Practical LLM Privacy and IP Protection',
+        authors: 'Yaxin Li, Pai Zheng, Jiayu Li, Haoran Yan, Diwen Xue, Yan Long',
+        venue: 'arXiv 2026',
+        links: {
+            pdf: 'https://arxiv.org/pdf/2612.03659',
+            website: 'https://arxiv.org/abs/2612.03659'
+        },
+        extraLinks: [
+            { label: 'arXiv', url: 'https://arxiv.org/abs/2612.03659' }
+        ]
+    },
+    {
+        year: 2026,
+        type: 'Preprint',
+        area: ['physical-sensing-security'],
+        title: 'RouterWeave: A Unified Observation Layer for Cross-Platform Activity Analysis via Home Routers',
+        authors: 'Chengeng Liu, Ronghua Li, Yan Long, Shinan Liu',
+        venue: 'arXiv 2026',
+        links: {
+            pdf: 'https://arxiv.org/pdf/2611.26134',
+            website: 'https://arxiv.org/abs/2611.26134'
+        },
+        extraLinks: [
+            { label: 'arXiv', url: 'https://arxiv.org/abs/2611.26134' }
+        ]
+    },
+    {
         year: 2026,
         type: 'Preprint',
         area: ['software-ai-security'],
@@ -48,6 +99,7 @@ const publicationsData = [
         authors: 'Haoran Yan, Ziyu Shao, Shuhao Zhang, Qinhong Jiang, Yan Long',
         venue: 'USENIX Security 2026',
         ccf: 'CCF-A',
+        acceptanceRate: 'Acceptance rate 13.2%',
         links: {
             pdf: 'files/usenix26-injecteave.pdf',
             website: 'https://injecteave.github.io/'
@@ -65,6 +117,7 @@ const publicationsData = [
         authors: 'Qinhong Jiang*, Yan Long*, Youqian Zhang*, Chen Yan, Xiaoyu Ji, Xiapu Luo, Kevin Fu, Jiannong Cao, Wenyuan Xu',
         venue: 'USENIX Security 2026',
         ccf: 'CCF-A',
+        acceptanceRate: 'Acceptance rate 13.2%',
         links: {
             pdf: 'files/usenix26-sok.pdf',
             website: 'https://iemi-research-database.github.io/'
